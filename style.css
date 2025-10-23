@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: monospace;
+    background-color: #1d3557;
+    min-height: 100vh;
+}
+.container {
+    width: 500px;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 35px;
+    background-color: #a2d2ff;
+    color: #1d3557;
+    border-radius: 40px;
+    box-shadow: 2px 2px 15px grey;
+}
+.container h2 {
+    font-size: 30px;
+    letter-spacing: 6px;
+}
+.container textarea {
+    position: relative;
+    resize: none;
+    padding: 15px;
+    background-color: #f1faee;
+    border-radius: 15px;
+    border: none;
+    color: #000;
+}
+.container textarea::placeholder{
+    color: #000;
+}
+.container p {
+    font-size: 18px;
+    letter-spacing: 5px;
+}
